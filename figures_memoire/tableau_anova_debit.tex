@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Tableau d'ANOVA multifactorielle sur le débit de décodage (Validation H3).}
+\label{tab:anova_debit}
+\begin{tabular}{lrrrr}
+\toprule
+ & df & F & PR(>F) & eta_sq \\
+\midrule
+C(weight_quantization) & 2.000000 & 181.120931 & 0.000000 & 0.701013 \\
+C(kv_quantization) & 3.000000 & 14.594939 & 0.000000 & 0.084733 \\
+C(flash_attention) & 1.000000 & 1.592366 & 0.211954 & 0.003082 \\
+C(context_length) & 3.000000 & 16.565256 & 0.000000 & 0.096172 \\
+C(flash_attention):C(kv_quantization) & 3.000000 & 0.141843 & 0.934490 & 0.000823 \\
+Residual & 59.000000 & NaN & NaN & 0.114177 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,83 @@
+[2026-10-21 11:54:56] ==========================================================
+[2026-10-21 11:54:56] SUPERVISION DE CAMPAGNE — phase=3 serveur=yawen@192.168.1.162
+[2026-10-21 11:54:56] Journal distant : C:/Users/yawen/memoire-llm-gpu/results/campaign.log
+[2026-10-21 11:54:56] ==========================================================
+[2026-10-21 11:54:57] Lancement n.1 — 40 configuration(s) restantes
+[2026-10-21 11:56:56] Arret demande (Ctrl+C). Le CSV est sauvegarde, la reprise se fera au lancement suivant.
+[2026-10-21 11:58:15] ==========================================================
+[2026-10-21 11:58:15] SUPERVISION DE CAMPAGNE — phase=3 serveur=yawen@192.168.1.162
+[2026-10-21 11:58:15] Journal distant : C:/Users/yawen/memoire-llm-gpu/results/campaign.log
+[2026-10-21 11:58:15] ==========================================================
+[2026-10-21 11:58:16] Processus orphelin de la campagne arrete(s) :
+[2026-10-21 11:58:16]   ORPHELIN PID=7528 : "c:\windows\system32\cmd.exe" /c "C:/Users/yawen/memoire-llm-gpu/campagne_auto.bat 3"
+[2026-10-21 11:58:16]   ORPHELIN PID=5700 : python  scripts\run_campaign.py --phase 3 --gpu-wait 480 --timeout 90
+[2026-10-21 11:58:16]   ORPHELIN PID=8004 : "C:\Users\yawen\AppData\Local\Programs\Python\Python311\python.exe" scripts\run_campaign.py --phase 3 --gpu-wait 480 --timeout 90
+[2026-10-21 11:58:21] Lancement n.1 — 40 configuration(s) restantes
+[2026-10-21 12:13:26] ==========================================================
+[2026-10-21 12:13:26] SUPERVISION DE CAMPAGNE — phase=3 serveur=yawen@192.168.1.162
+[2026-10-21 12:13:26] Journal distant : C:/Users/yawen/memoire-llm-gpu/results/campaign.log
+[2026-10-21 12:13:26] ==========================================================
+[2026-10-21 12:13:27] Lancement n.1 — 40 configuration(s) restantes
+[2026-10-21 13:28:03] Session interrompue (code 255) — coupure reseau, electrique ou plantage.
+[2026-10-21 13:28:03] Reprise automatique dans 60s (aucune mesure perdue)
+[2026-10-21 13:29:05] Lancement n.2 — 40 configuration(s) restantes
+[2026-10-21 13:33:36] Serveur injoignable apres la session (code 255) -> nouvel essai dans 60s
+[2026-10-21 13:34:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:35:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:36:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:37:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:38:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:39:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:40:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:41:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:42:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:43:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:44:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:45:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:46:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:47:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:48:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-21 13:49:36] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-22 12:25:59] Lancement n.3 — 40 configuration(s) restantes
+[2026-10-22 14:55:12] Session interrompue (code 255) — coupure reseau, electrique ou plantage.
+[2026-10-22 14:55:12] Reprise automatique dans 60s (aucune mesure perdue)
+[2026-10-22 14:56:13] Lancement n.4 — 40 configuration(s) restantes
+[2026-10-22 18:48:19] Session interrompue (code 255) — coupure reseau, electrique ou plantage.
+[2026-10-22 18:48:19] Reprise automatique dans 60s (aucune mesure perdue)
+[2026-10-22 18:49:20] Lancement n.5 — 39 configuration(s) restantes
+[2026-10-23 14:22:21] Session interrompue (code 255) — coupure reseau, electrique ou plantage.
+[2026-10-23 14:22:21] Reprise automatique dans 60s (aucune mesure perdue)
+[2026-10-23 14:23:21] Lancement n.6 — 39 configuration(s) restantes
+[2026-10-23 16:22:02] Session interrompue (code 255) — coupure reseau, electrique ou plantage.
+[2026-10-23 16:22:02] Reprise automatique dans 60s (aucune mesure perdue)
+[2026-10-23 16:23:03] Lancement n.7 — 17 configuration(s) restantes
+[2026-10-23 17:27:10] Session interrompue (code 255) — coupure reseau, electrique ou plantage.
+[2026-10-23 17:27:10] Reprise automatique dans 60s (aucune mesure perdue)
+[2026-10-23 17:28:11] Lancement n.8 — 8 configuration(s) restantes
+[2026-10-23 17:37:25] Serveur injoignable apres la session (code 255) -> nouvel essai dans 60s
+[2026-10-23 17:38:25] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 17:39:25] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 17:40:26] Lancement n.9 — 8 configuration(s) restantes
+[2026-10-23 18:32:51] Serveur injoignable apres la session (code 255) -> nouvel essai dans 60s
+[2026-10-23 18:33:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:34:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:35:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:36:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:37:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:38:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:39:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:40:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:41:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:42:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:43:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:44:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:45:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:46:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:47:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:48:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:49:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:50:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:51:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:52:51] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 18:53:52] Lancement n.10 — 4 configuration(s) restantes
+[2026-10-23 19:32:02] TERMINE : plus aucune configuration a faire (phase 3).

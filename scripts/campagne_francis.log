@@ -1,0 +1,11 @@
+[2026-10-23 15:33:55] ==========================================================
+[2026-10-23 15:33:55] SUPERVISION DE CAMPAGNE — phase=all serveur=Adeline@100.81.159.111
+[2026-10-23 15:33:55] Journal distant : C:/Users/adeline/memoire-llm-gpu/results/campaign.log
+[2026-10-23 15:33:55] ==========================================================
+[2026-10-23 15:34:15] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 15:35:28] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 15:36:30] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 15:37:32] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 15:38:35] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 15:39:37] Serveur injoignable ou dry-run en echec -> nouvel essai dans 60s
+[2026-10-23 15:39:55] Arret demande (Ctrl+C). Le CSV est sauvegarde, la reprise se fera au lancement suivant.
