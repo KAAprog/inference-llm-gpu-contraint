@@ -5,7 +5,11 @@ $mesScripts = @(
     '01_quant_poids.py',
     '02_quant_cache_v2.py',
     '03_quant_conjointe_v2.py',
-    'campagne_auto.bat'
+    'campagne_auto.bat',
+    'v3_run_campaign.py',
+    'v3_benchmark.py',
+    'v3_verify_ppl.py',
+    'v3_campagne_auto.bat'
 )
 
 $tue = 0
